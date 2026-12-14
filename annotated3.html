@@ -3,13 +3,20 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://www.w3schools.com/w3css/5/w3.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <title>Enigmatic Enterprises Inc</title>
-    <style> body {background-color:palegreen;}</style>
+    <title>Infographic: DNA Test Side Story | Enigmatic Enterprises Inc</title>
+    <style> body {background-color:palegreen; padding-top: 40px;}
+      /* Optional pure-CSS hover dropdown for desktop (replaces jQuery script) */
+    @media (min-width: 992px) {
+      .navbar .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+      }
+    }
+    </style>
 </head>
+
 <body>
 
 <!-- Navigation -->
@@ -34,7 +41,19 @@
           <a class="nav-link" href="contact.html">Contact</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="about.html">About</a>
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" role="button" data-bs-toggle="dropdown" aria-expanded="false" href="portfolio.html">Portfolio</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="portfolio.html">Portfolio</a></li>
+            <li><a tabindex="-1" class="dropdown-item" href="annotated1.html">Video: The Interview</a></li>
+            <li><a tabindex="-1" class="dropdown-item" href="annotated2.html">Tech Illustration</a></li>
+            <li><a tabindex="-1" class="dropdown-item active" href="annotated3.html" aria-current="page">Infographic</a></li>
+            <li><a tabindex="-1" class="dropdown-item" href="annotated4.html">Job Performance Aid</a></li>
+            <li><a tabindex="-1" class="dropdown-item" href="annotated5.html">Video: Self-Record</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="JaKobi_Burton_ID_SCALE_Resume_2025.pdf">Resume</a></li>
         </li>
       </ul>
       <!-- Removed until search content available on site
@@ -47,45 +66,94 @@
 </nav>
 
 <!-- Header -->
-<div class="container-fluid text-center my-3">
-  <div class="row bg-success"></div>
+<main class="container my-4">
+  <h1 class="text-center pb-2 mb-4 border-bottom border-success">Infographic: DNA Test Side Story (2024)</h1>
+    <div class="row g-4 align-items-start">
+      <!-- Left Column: Project Details --> 
+      <div class="col-lg-6 text-start">
+          <h2 class="h3">Project Description</h2>
+            <p>Graduate-level instructional graphics design project focused on teaching consumers how two leading genetic genealogy services, AncestryDNA and 23andMe, compare across key decision-making factors. The goal was to research multiple sources, synthesize complex information, and present it in a visual format that would help learners quickly evaluate the strengths and limitations of each service.</p>
+          <h2 class="h3 mt-4">My Role</h2>
+            <p>Conducted research, analyzed and synthesized comparison data, developed the visual concept, created the infographic layout and graphics, and incorporated peer feedback throughout the design process.</p>
+          <h2 class="h3 mt-4">Design Choices</h2>
+            <ul>
+              <li>Used a <em>West Side Story</em> rivalry theme to transform a product comparison into a memorable visual narrative and increase learner engagement.</li>
+              <li>Organized information into side-by-side comparisons and multiple visual formats (maps, charts, and statistics) to support quick interpretation of complex data.</li>
+              <li>Refined color choices, contrast, and information hierarchy based on peer feedback to improve readability and accessibility.</li>
+            </ul>
+            <div class="container mt-5 p-2 rounded border border-2 border-success">
+            <h3 class="h4 text-center">Skills Demonstrated</h3>
+              <ul class="list-group list-group-horizontal justify-content-center flex-wrap">
+                <li class="list-group-item list-group-item-success py-1">Content curation</li>
+                <li class="list-group-item list-group-item-success py-1">Data visualization</li>
+                <li class="list-group-item list-group-item-success py-1">Graphic design</li>
+                <li class="list-group-item list-group-item-success py-1">Snagit</li>
+                <li class="list-group-item list-group-item-success py-1">Typography</li>
+                <li class="list-group-item list-group-item-success py-1">Visual storytelling</li>
+              </ul>
+            </div>
+      </div> 
 
-  <div class="row">
-    <h1 class="mt-5 mb-2 border-bottom border-success">Project 3</h1>
-  </div>
+      <!-- Right Column: Carousel & Artifacts -->
+      <div class="col-lg-6 text-center">
+        <!-- Carousel -->
+        <div id="demo" class="carousel slide shadow-sm rounded overflow-hidden">
 
-  <div class="row">
-    <div class="row g-4 py-5">
-      <div class="col d-flex align-items-start">
-        <i class="fa fa-file-text px-2" style="font-size:36px;color:green"></i>
-        <div class="col"> <h2 class="text-sm-start">Project Description</h2>
-          <p class="text-sm-start">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem temporibus molestiae tenetur expedita itaque aperiam, eveniet, dolorum rem consequuntur labore minima ab harum earum. Architecto, ea dolores? Quisquam, dicta temporibus.</p>
-          <p class="text-sm-start">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate repellat placeat eum dolorum mollitia id vitae repudiandae, veniam, atque laborum quae quam est fugit tempora, at vel expedita rem optio.</p>
+          <!-- Indicators/dots -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+
+          <!-- The slideshow/carousel -->
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <h3 class="h5 my-2">Product comparison using <em>West Side Story</em> theme.</h3>
+              <img src="images/IG1.png" alt="Product comparison using West Side Story theme." class="d-block w-100">
+
+            </div>
+            <div class="carousel-item">
+              <h3 class="h5 my-2">Product facts displayed graphically in a vertical side by side comparison.</h3>
+              <img src="images/IG2.png" alt="Product facts displayed graphically in a vertical side by side comparison." class="d-block w-100">
+                
+            </div>
+            <div class="carousel-item">
+              <h3 class="h5 my-2">Example of techniques used to improve color contrast.</h3>
+              <img src="images/IG3.png" alt="Example of techniques used to improve color contrast." class="d-block w-100">
+               
+            </div>
+          </div>
+
+          <!-- Left and right controls/icons -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
         </div>
-      </div>
-    <div class="col-sm" >
-      <!-- Removed until link works
-       <div class="ratio ratio-16x9">  
-        <iframe src="https://drive.google.com/file/d/1XYERZwsQQyB3UXu6Ow61wkAOVTvR0NB-/preview" title="A video contrasting formal and informal learning." allow="fullscreen"></iframe>
-      </div> -->
-      <div class="ratio ratio-16x9 text-bg-warning">
-        <div><h3 class="">Coming Soon</h3></div>
+        <p class="text-muted small mt-2">Navigate through sample images using the arrows above.</p><hr>
+        <p class="fw-semibold">Use the link below to view original artifact.</p>
+          <div class="d-grid gap-2 col-md-6 mx-auto">
+            <a href="https://drive.google.com/file/d/1P8TIom3VMjZvVDHhUU2Pyg1VYgmFXXvC/view?usp=sharing" class="btn btn-success" target="_blank" rel="noopener noreferrer">
+              <i class="fa fa-eye me-1" aria-hidden="true"></i> VIEW: Full Infographic
+            </a>
+            
+          </div>
       </div>
     </div>
-  </div>
-</div>
+</main>
 
   
 <!-- Footer -->
-<div class="container-sm">
+<div class="container">
   <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top border-success">
-    <p class="col-sm-4 mb-0 text-body-secondary">© 2025 Enigmatic Enterprises Inc</p>
-
-    <a href="/" class="col-sm-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none" aria-label="Bootstrap">
-      <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg>
-    </a>
-
-    <ul class="nav col-sm-4 justify-content-end text-body-secondary">
+    <p class="col-md-4 mb-0 text-body-secondary">© 2025 Enigmatic Enterprises Inc</p>
+   
+    <ul class="nav col-md-8 justify-content-end">
       <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Home</a></li>
       <li class="nav-item"><a href="newclient.html" class="nav-link px-2 text-body-secondary">New Client</a></li>
       <li class="nav-item"><a href="resources.html" class="nav-link px-2 text-body-secondary">Resources</a></li>
@@ -94,6 +162,7 @@
     </ul>
   </footer>
 </div>
-
+<!-- Scripts loaded at bottom of body for faster initial page render -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
